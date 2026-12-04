@@ -15,7 +15,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/go-getter v1.8.10
 	github.com/pkg/errors v0.9.1
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	go.uber.org/zap v1.28.0
 	google.golang.org/grpc v1.85.0
 	k8s.io/api v0.37.2
