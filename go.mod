@@ -1,6 +1,6 @@
 module github.com/upbound/provider-terraform
 
-go 1.26.11
+go 1.26.12
 
 tool golang.org/x/tools/cmd/goimports
 
